@@ -1,0 +1,68 @@
+AGRISEED — FINAL PUBLICATION CHECKLIST
+=======================================
+
+1. ACHIEVEMENT
+--------------
+Project achievement to describe:
+Winner — AGRITHON hackathon, Dr. C. V. Raman University (CVRU).
+
+Before publishing, add:
+- Event year and date
+- Official category / result wording
+- Certificate or official result link
+- Presentation and prototype photographs
+
+2. BUILD
+--------
+Known project components:
+- ESP32
+- Four yellow geared DC motors
+- L298 motor-driver module
+- LCD
+- IR sensor
+- Seed-tape-based sowing concept
+- Approximately 10 cm target spacing
+
+Confirm:
+- Exact board and module models
+- Motor assignments
+- Driver board count and motor grouping
+- IR sensor's exact purpose
+- LCD interface and displayed information
+- Mechanical tape path and placement mechanism
+- Power supply and wiring
+
+3. SOFTWARE
+-----------
+- Actual ESP32 firmware
+- GPIO pin mapping
+- Motor direction and speed logic
+- IR sensor logic
+- LCD display logic
+- Build and upload instructions
+
+4. PROTOTYPE EVIDENCE
+---------------------
+- Full machine photograph
+- Seed tape photograph
+- Motor and driver close-up
+- LCD / IR sensor close-up
+- Real demonstration video
+- AGRITHON presentation photographs
+- Winner certificate / result evidence
+
+5. TESTING
+----------
+- Repeated seed spacing measurements
+- Tape feed consistency
+- Motor performance under load
+- IR sensor detection reliability
+- Power and operating duration
+- Controlled field trial
+- Comparison with manual placement, if performed
+
+6. CLAIMS
+---------
+Use "target spacing" until actual measurements verify consistency.
+Use "designed to reduce manual effort" until time/labour savings are measured.
+Do not claim yield improvement or universal crop suitability without field data.
