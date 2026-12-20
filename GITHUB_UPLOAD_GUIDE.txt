@@ -1,0 +1,73 @@
+AGRISEED — GITHUB UPLOAD GUIDE
+==============================
+
+SUGGESTED REPOSITORY NAME
+-------------------------
+agriseed-seed-tape-assisted-sowing
+
+GITHUB DESCRIPTION
+------------------
+AGRITHON-winning ESP32-based seed-tape-assisted sowing prototype targeting
+approximately 10 cm seed spacing with motorized placement and IR sensing.
+
+SUGGESTED TOPICS
+----------------
+agriseed, agritech, agriculture, seed-tape, precision-sowing, esp32,
+embedded-systems, automation, sustainable-agriculture, cvru
+
+CREATE THE REPOSITORY
+---------------------
+1. Sign in to GitHub.
+2. Create a NEW repository using the name above.
+3. Choose Public after checking team permissions and IP terms.
+4. Do NOT initialize with README, .gitignore, or license; these are included.
+5. Copy the repository URL.
+
+UPLOAD USING GIT
+----------------
+Extract AGRISEED_GitHub_Repository.zip.
+Open Terminal / PowerShell inside the extracted folder.
+
+Run:
+
+git init
+git add .
+git commit -m "Initial commit: AGRISEED project documentation"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/agriseed-seed-tape-assisted-sowing.git
+git push -u origin main
+
+Replace YOUR-USERNAME with your GitHub username.
+
+If origin already exists:
+git remote set-url origin https://github.com/YOUR-USERNAME/agriseed-seed-tape-assisted-sowing.git
+
+GITHUB ABOUT SECTION
+--------------------
+Description:
+AGRITHON-winning ESP32-based seed-tape-assisted sowing prototype targeting
+approximately 10 cm seed spacing.
+
+Topics:
+agriseed, agritech, agriculture, seed-tape, precision-sowing, esp32,
+embedded-systems, automation, sustainable-agriculture, cvru
+
+BEFORE PUBLICATION
+------------------
+[ ] Confirm the event year, category, official result, and winner certificate.
+[ ] Confirm contributor names and roles.
+[ ] Add actual prototype and AGRITHON photographs.
+[ ] Add exact ESP32 board and LCD model.
+[ ] Confirm number/model of L298 driver boards and motor grouping.
+[ ] Document the IR sensor's exact role.
+[ ] Add the actual wiring and mechanical drawings.
+[ ] Add the working ESP32 firmware.
+[ ] Record repeated measurements against the 10 cm target.
+[ ] Remove unverified claims and all private information.
+[ ] Confirm project IP ownership and contributor permissions.
+
+IMPORTANT
+---------
+This starter documents the known build components and concept. It does not
+include the original firmware, pin mapping, or unverified mechanical details.
+Add those from the actual prototype rather than using guessed values.
