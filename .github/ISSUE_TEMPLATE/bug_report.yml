@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a reproducible issue with the AGRISEED prototype or documentation
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Hardware configuration
+      description: Include ESP32, motor driver, sensor, and display models.
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Photos, logs, or measurements
