@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest an improvement to AGRISEED
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Project area
+      options:
+        - Mechanical seed-tape system
+        - Motor control
+        - ESP32 firmware
+        - IR sensing
+        - LCD interface
+        - Testing and calibration
+        - Documentation
+    validations:
+      required: true
