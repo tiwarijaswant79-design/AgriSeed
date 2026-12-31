@@ -189,6 +189,10 @@ The next step is to test the real prototype and record:
 
 See [`docs/TEST_AND_VALIDATION.md`](docs/TEST_AND_VALIDATION.md).
 
+### Record spacing observations
+
+Use the blank [sample spacing log](demo_data/sample_spacing_log.csv) to record each trial, date, target spacing, measured spacing, surface, tape type and notes. For a measured interval, absolute spacing error is `|measured spacing − target spacing|` in centimetres. The 10 cm entries are targets, not measured results. The template contains no completed performance data.
+
 ## About the project lead
 
 **Jaswant Prakash Tiwari** is a B.Tech Computer Science & Engineering student at Dr. C. V. Raman University, Chhattisgarh, with interests in embedded systems, IoT, software development, and practical engineering solutions.
