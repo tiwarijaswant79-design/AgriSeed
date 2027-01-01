@@ -193,6 +193,8 @@ See [`docs/TEST_AND_VALIDATION.md`](docs/TEST_AND_VALIDATION.md).
 
 Use the blank [sample spacing log](demo_data/sample_spacing_log.csv) to record each trial, date, target spacing, measured spacing, surface, tape type and notes. For a measured interval, absolute spacing error is `|measured spacing − target spacing|` in centimetres. The 10 cm entries are targets, not measured results. The template contains no completed performance data.
 
+When summarizing real trials, report the number of measured intervals, mean and range of absolute spacing errors, test surface and tape type. For a manual-versus-prototype comparison, record row length, elapsed time and interruptions under comparable conditions. Keep unperformed tests marked `Not tested` rather than treating blank values as zero.
+
 ## About the project lead
 
 **Jaswant Prakash Tiwari** is a B.Tech Computer Science & Engineering student at Dr. C. V. Raman University, Chhattisgarh, with interests in embedded systems, IoT, software development, and practical engineering solutions.
