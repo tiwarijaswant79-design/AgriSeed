@@ -100,6 +100,8 @@ This is a functional overview, not a verified pin-level wiring diagram. The fina
 | Seed tape | Holds seed positions at a planned interval |
 | Mechanical feed / placement assembly | Advances and positions the seed tape |
 
+See the [bill of materials](hardware/BILL_OF_MATERIALS.md) for the recorded components and fields still to confirm on the physical prototype. It is a working inventory, not a finalized purchasing list: exact models, driver-board quantity and power ratings remain to be verified.
+
 ## Why AGRISEED is useful
 
 AGRISEED is intended to address practical sowing challenges:
